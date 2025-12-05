@@ -1,0 +1,1 @@
+export {Product as Product} from "./productController.js"
